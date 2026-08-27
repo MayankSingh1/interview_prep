@@ -1,0 +1,10 @@
+{
+  "name": "interview-coach",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix prototype",
+    "build": "npm run build --prefix prototype",
+    "preview": "npm run preview --prefix prototype",
+    "lint": "npm run lint --prefix prototype"
+  }
+}
